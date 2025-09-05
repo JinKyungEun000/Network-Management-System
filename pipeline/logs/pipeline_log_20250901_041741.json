@@ -1,0 +1,32 @@
+{
+  "question": "CE1 장비에서 OSPF 프로세스 1의 Ethernet0/0 인터페이스 비용을 100으로 설정하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_041741",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_041741"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE1(config)# interface Ethernet0/0\nCE1(config-if)# ip ospf cost 100",
+      "timestamp": "20250901_041741"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "CE1(config)# interface GigabitEthernet0/0/0/0\nCE1(config-if)# ip ospf cost 100\n\nReference: [SECTION] ospf_area process: 1 area: 0 interfaces: - GigabitEthernet0/0/0/0 - GigabitEthernet0/0/0/2 - Loopback0",
+      "timestamp": "20250901_041741"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "CE1(config)# interface GigabitEthernet0/0/0/0\nCE1(config-if)# ip ospf cost 100\n\nSource of Reference: Retrieved network device configurations.",
+      "timestamp": "20250901_041741"
+    },
+    {
+      "step": "final_response",
+      "content": "Final Answer\nCE1(config)# interface GigabitEthernet0/0/0/0\\nCE1(config-if)# ip ospf cost 100\n\nExplanation\nThe command configures the OSPF cost of Ethernet0/0 interface on CE1 to 100.\n\nReference\nRetrieved network device configurations.",
+      "timestamp": "20250901_041741"
+    }
+  ]
+}

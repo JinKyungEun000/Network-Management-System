@@ -1,0 +1,8 @@
+[METADATA]
+section: xyzroot
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+
+[CONTENT]
+[SECTION] xyzroot
+value: 0

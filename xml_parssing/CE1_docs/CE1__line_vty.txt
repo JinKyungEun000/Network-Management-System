@@ -1,0 +1,11 @@
+[METADATA]
+section: line_vty
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] line_vty
+line.vty.first: 0
+line.vty.last: 4
+line.vty.password.secret: 12345678
+line.vty.transport.input: ssh

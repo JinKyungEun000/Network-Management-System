@@ -1,0 +1,22 @@
+{
+  "question": "AS 65000에 속한 장비들 중에서 iBGP 피어가 없는 장비는 몇 개인가?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_084308",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_084308"
+    },
+    {
+      "step": "initial_draft",
+      "content": "iBGP 피어가 없는 장비는 0개입니다.",
+      "timestamp": "20250902_084308"
+    },
+    {
+      "step": "final_response",
+      "content": "0",
+      "timestamp": "20250902_084308"
+    }
+  ]
+}

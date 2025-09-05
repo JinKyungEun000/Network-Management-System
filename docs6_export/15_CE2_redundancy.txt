@@ -1,0 +1,8 @@
+[METADATA]
+section: redundancy
+device_name: CE2
+source: /workspace/jke/agent/dataset/ce2.xml
+
+[CONTENT]
+[SECTION] redundancy
+present: True

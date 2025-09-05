@@ -1,0 +1,9 @@
+[METADATA]
+section: device_ssh_hostkey
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+
+[CONTENT]
+[SECTION] device_ssh_hostkey
+algorithm: ssh-rsa
+key_data: ************

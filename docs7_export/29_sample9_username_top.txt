@@ -1,0 +1,13 @@
+[METADATA]
+section: username_top
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+username: nso
+
+[CONTENT]
+[SECTION] username
+name: nso
+groups:
+  - cisco-support
+  - root-lr
+secret: enc=5, password=************

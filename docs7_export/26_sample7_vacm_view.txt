@@ -1,0 +1,8 @@
+[METADATA]
+section: vacm_view
+device_name: sample7
+source: /workspace/jke/agent/dataset/sample7.xml
+
+[CONTENT]
+[SECTION] vacm_view
+- view:internet, subtree:1.3.6.1, type:included

@@ -1,0 +1,22 @@
+{
+  "question": "CE1 장비에서 L2VPN 가상회선 상태를 확인하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_074223",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_074223"
+    },
+    {
+      "step": "initial_draft",
+      "content": "`show l2vpn vfi`",
+      "timestamp": "20250902_074223"
+    },
+    {
+      "step": "final_response",
+      "content": "CE1",
+      "timestamp": "20250902_074223"
+    }
+  ]
+}

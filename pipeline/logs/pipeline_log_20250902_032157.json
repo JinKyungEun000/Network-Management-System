@@ -1,0 +1,22 @@
+{
+  "question": "CE1 장비의 인터페이스 IP 상태를 간략히 확인하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_032157",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_032157"
+    },
+    {
+      "step": "initial_draft",
+      "content": "`show ip interface brief`",
+      "timestamp": "20250902_032157"
+    },
+    {
+      "step": "final_response",
+      "content": "show ip interface brief",
+      "timestamp": "20250902_032157"
+    }
+  ]
+}

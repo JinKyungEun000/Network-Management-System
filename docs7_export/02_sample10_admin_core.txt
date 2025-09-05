@@ -1,0 +1,15 @@
+[METADATA]
+section: admin_core
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+
+[CONTENT]
+[SECTION] admin_core
+fpd_auto_upgrade: disable
+disk_minor: 80
+disk_severe: 90
+disk_critical: 95
+mem_minor: 80
+mem_severe: 90
+mem_critical: 95
+mem_recovery_enabled: false

@@ -1,0 +1,11 @@
+[METADATA]
+section: ip
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] ip
+ip.domain.name: examdomain.com
+ip.ssh.version: 2
+ip.http.server: false
+ip.http.secure-server: false

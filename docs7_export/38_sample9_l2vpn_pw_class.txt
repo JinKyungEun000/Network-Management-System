@@ -1,0 +1,10 @@
+[METADATA]
+section: l2vpn_pw_class
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+pw_class: PWClass_13_30-30-30-30
+
+[CONTENT]
+[SECTION] l2vpn_pw_class
+name: PWClass_13_30-30-30-30
+encapsulation_mpls: True

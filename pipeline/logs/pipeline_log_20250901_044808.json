@@ -1,0 +1,32 @@
+{
+  "question": "장비 'Router8'에서 BGP 경로가 누락된 현상을 해결하기 위한 명령어는 무엇인가요?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_044808",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_044808"
+    },
+    {
+      "step": "initial_draft",
+      "content": "To resolve the issue of missing BGP routes on device 'Router8', you can use the command: \n```\nshow ip bgp\n```",
+      "timestamp": "20250901_044808"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "To resolve the issue of missing BGP routes on device 'Router8', you can use the command: \n```\nshow ip bgp vpnv4 unicast\n``` \n\nSource of Reference: [SECTION] bgp, [SECTION] bgp_neighbor",
+      "timestamp": "20250901_044808"
+    },
+    {
+      "step": "iteration_3_revised",
+      "content": "To resolve the issue of missing BGP routes on device 'Router8', you can use the command: \n```\nshow ip bgp vpnv4 unicast\n``` \n\nSource of Reference: [SECTION] bgp_neighbor",
+      "timestamp": "20250901_044808"
+    },
+    {
+      "step": "final_response",
+      "content": "Final Answer\nshow ip bgp vpnv4 unicast\n\nExplanation\nThis command, \"show ip bgp vpnv4 unicast\", is used to address the issue of missing BGP routes on device 'Router8' by displaying the BGP VPNv4 unicast routes.\n\nReference\nSource of Reference: [SECTION] bgp_neighbor",
+      "timestamp": "20250901_044808"
+    }
+  ]
+}

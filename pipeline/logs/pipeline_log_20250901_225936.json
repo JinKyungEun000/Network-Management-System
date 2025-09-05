@@ -1,0 +1,27 @@
+{
+  "question": "CE1 장비의 시간대(Timezone)는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_225936",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_225936"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE1 장비의 시간대는 UTC+9입니다.",
+      "timestamp": "20250901_225936"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "CE1 장비의 시간대는 KST (UTC+9)입니다.",
+      "timestamp": "20250901_225936"
+    },
+    {
+      "step": "final_response",
+      "content": "KST (UTC+9)",
+      "timestamp": "20250901_225936"
+    }
+  ]
+}

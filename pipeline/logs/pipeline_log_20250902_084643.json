@@ -1,0 +1,22 @@
+{
+  "question": "BGP 설정이 되어 있지만 eBGP 피어가 없는 장비는 몇 개인가?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_084643",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_084643"
+    },
+    {
+      "step": "initial_draft",
+      "content": "BGP 설정이 되어 있지만 eBGP 피어가 없는 장비의 수는 0개입니다.",
+      "timestamp": "20250902_084643"
+    },
+    {
+      "step": "final_response",
+      "content": "0",
+      "timestamp": "20250902_084643"
+    }
+  ]
+}

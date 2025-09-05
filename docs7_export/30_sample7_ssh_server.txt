@@ -1,0 +1,9 @@
+[METADATA]
+section: ssh_server
+device_name: sample7
+source: /workspace/jke/agent/dataset/sample7.xml
+
+[CONTENT]
+[SECTION] ssh_server
+netconf_vrf: default
+server_vrf: default

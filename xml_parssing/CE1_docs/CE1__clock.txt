@@ -1,0 +1,10 @@
+[METADATA]
+section: clock
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] clock
+clock.timezone.zone: KST
+clock.timezone.hours: 9
+clock.timezone.minutes: 0

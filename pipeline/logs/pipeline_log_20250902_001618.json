@@ -1,0 +1,27 @@
+{
+  "question": "구성된 L2VPN pseudowire 회선(장비쌍) 목록은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_001618",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_001618"
+    },
+    {
+      "step": "initial_draft",
+      "content": "L2VPN pseudowire 회선 목록은 다음과 같습니다:\n\n1. VPLS (Virtual Private LAN Service)\n2. VPWS (Virtual Private Wire Service)\n3. EoMPLS (Ethernet over MPLS)\n4. ATM Pseudowire\n5. Frame Relay Pseudowire\n6. HDLC Pseudowire",
+      "timestamp": "20250902_001618"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "L2VPN pseudowire 회선 목록은 다음과 같습니다:\n\n1. P2P_sample9_sample7 (GigabitEthernet0/0/0/0.1, neighbor: 1.1.1.1, pw_id: 31, pw_class: PWClass_13_30-30-30-30)",
+      "timestamp": "20250902_001618"
+    },
+    {
+      "step": "final_response",
+      "content": "P2P_sample9_sample7",
+      "timestamp": "20250902_001618"
+    }
+  ]
+}

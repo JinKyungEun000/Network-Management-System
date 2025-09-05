@@ -1,0 +1,12 @@
+[METADATA]
+section: interface
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+ifname: GigabitEthernet0/0/0/0
+
+[CONTENT]
+[SECTION] interface
+name: GigabitEthernet0/0/0/0
+description: Core-facing interface
+ipv4: 10.1.13.2 255.255.255.0
+shutdown: False

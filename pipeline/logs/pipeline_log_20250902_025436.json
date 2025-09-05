@@ -1,0 +1,22 @@
+{
+  "question": "sample8 장비의 인터페이스-IP 매핑은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_025436",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_025436"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Sample8 장비의 인터페이스-IP 매핑 정보는 제공되지 않았습니다.",
+      "timestamp": "20250902_025436"
+    },
+    {
+      "step": "final_response",
+      "content": "정보가 제공되지 않았습니다.",
+      "timestamp": "20250902_025436"
+    }
+  ]
+}

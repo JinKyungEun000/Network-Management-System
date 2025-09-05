@@ -1,0 +1,22 @@
+{
+  "question": "CE2 장비의 인터페이스-IP 매핑은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_050226",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_050226"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE2 장비의 인터페이스-IP 매핑 정보는 제공되지 않았습니다.",
+      "timestamp": "20250902_050226"
+    },
+    {
+      "step": "final_response",
+      "content": "정보 제공되지 않음",
+      "timestamp": "20250902_050226"
+    }
+  ]
+}

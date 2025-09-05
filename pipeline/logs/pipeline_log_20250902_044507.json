@@ -1,0 +1,27 @@
+{
+  "question": "VRF exam-l3vpn 의 장비별 RD 매핑은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_044507",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_044507"
+    },
+    {
+      "step": "initial_draft",
+      "content": "VRF exam-l3vpn의 RD 매핑은 장비별로 다를 수 있지만, 일반적으로 다음과 같이 설정됩니다:\n\n- Cisco: 65000:1\n- Juniper: 65000:1\n- Huawei: 65000:1\n\n각 장비의 설정에 따라 다를 수 있으므로, 실제 구성에서 확인이 필요합니다.",
+      "timestamp": "20250902_044507"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "VRF exam-l3vpn의 RD 매핑은 장비별로 다음과 같이 설정됩니다:\n\n- sample7: 65000:1000\n- sample8: 65000:1000\n- sample9: 65000:1000\n- sample10: 65000:1000",
+      "timestamp": "20250902_044507"
+    },
+    {
+      "step": "final_response",
+      "content": "sample7, sample8, sample9, sample10",
+      "timestamp": "20250902_044507"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[METADATA]
+section: bgp_vrf_neighbor
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+asn: 65000
+vrf: exam-l3vpn
+neighbor: 192.168.2.11
+
+[CONTENT]
+[SECTION] bgp_vrf_neighbor
+asn: 65000
+vrf: exam-l3vpn
+neighbor: 192.168.2.11
+remote_as: 65002
+afi_safi_ipv4_unicast: True

@@ -1,0 +1,22 @@
+{
+  "question": "sample10 장비에서 GigabitEthernet0/0/0/1.200 인터페이스의 MOP xenabled 설정은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_005651",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_005651"
+    },
+    {
+      "step": "initial_draft",
+      "content": "MOP is disabled by default on Cisco devices. To enable it, the command would be `mop enabled`. If it is not explicitly configured, it remains disabled.",
+      "timestamp": "20250902_005651"
+    },
+    {
+      "step": "final_response",
+      "content": "disabled",
+      "timestamp": "20250902_005651"
+    }
+  ]
+}

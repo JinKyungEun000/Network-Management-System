@@ -1,0 +1,14 @@
+[METADATA]
+section: l2vpn_xconnect
+device_name: sample7
+source: /workspace/jke/agent/dataset/sample7.xml
+
+[CONTENT]
+[SECTION] l2vpn_xconnect
+group: L2VPN_Group
+name: P2P_sample7_sample9
+interface: GigabitEthernet0/0/0/0.1
+neighbor: 3.3.3.3
+pw_id: 13
+ip_version: ipv4
+pw_class: PWClass_13_30-30-30-30

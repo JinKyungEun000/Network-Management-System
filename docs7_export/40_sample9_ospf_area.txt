@@ -1,0 +1,14 @@
+[METADATA]
+section: ospf_area
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+area: 0
+
+[CONTENT]
+[SECTION] ospf_area
+process: 1
+area: 0
+interfaces:
+  - GigabitEthernet0/0/0/0
+  - GigabitEthernet0/0/0/2
+  - Loopback0

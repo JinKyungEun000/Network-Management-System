@@ -1,0 +1,22 @@
+{
+  "question": "SSH가 활성화되지 않은 장비의 이름은 무엇인가?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_021446",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_021446"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Telnet.",
+      "timestamp": "20250902_021446"
+    },
+    {
+      "step": "final_response",
+      "content": "Telnet",
+      "timestamp": "20250902_021446"
+    }
+  ]
+}

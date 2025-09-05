@@ -1,0 +1,22 @@
+{
+  "question": "sample7 장비의 Route Target Export 설정 개수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_004129",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_004129"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Sample7 장비의 Route Target Export 설정 개수는 0개입니다.",
+      "timestamp": "20250902_004129"
+    },
+    {
+      "step": "final_response",
+      "content": "0",
+      "timestamp": "20250902_004129"
+    }
+  ]
+}

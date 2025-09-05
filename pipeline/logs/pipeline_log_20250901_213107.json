@@ -1,0 +1,27 @@
+{
+  "question": "SSH가 활성화된 장비 목록은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_213107",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_213107"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Information not available",
+      "timestamp": "20250901_213107"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "CE1, CE2, sample10",
+      "timestamp": "20250901_213107"
+    },
+    {
+      "step": "final_response",
+      "content": "CE1, CE2, sample10",
+      "timestamp": "20250901_213107"
+    }
+  ]
+}

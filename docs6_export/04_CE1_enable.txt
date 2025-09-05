@@ -1,0 +1,9 @@
+[METADATA]
+section: enable
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+
+[CONTENT]
+[SECTION] enable
+password: ********
+secret: type=5, secret=************

@@ -1,0 +1,13 @@
+[METADATA]
+section: ip
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+
+[CONTENT]
+[SECTION] ip
+cef: True
+domain: examdomain.com
+ssh_version: 2
+forward_protocol_nd: True
+http_server: false
+http_secure_server: false

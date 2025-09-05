@@ -1,0 +1,22 @@
+{
+  "question": "sample10 장비에서 GigabitEthernet0/0/0/1.200 인터페이스의 MOP xenabled 설정은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_052233",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_052233"
+    },
+    {
+      "step": "initial_draft",
+      "content": "MOP is not enabled by default on GigabitEthernet0/0/0/1.200.",
+      "timestamp": "20250902_052233"
+    },
+    {
+      "step": "final_response",
+      "content": "MOP is not enabled",
+      "timestamp": "20250902_052233"
+    }
+  ]
+}

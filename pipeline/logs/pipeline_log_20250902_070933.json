@@ -1,0 +1,22 @@
+{
+  "question": "CE2 장비의 인터페이스 개수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_070933",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_070933"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE2 장비의 인터페이스 개수는 4개입니다.",
+      "timestamp": "20250902_070933"
+    },
+    {
+      "step": "final_response",
+      "content": "4",
+      "timestamp": "20250902_070933"
+    }
+  ]
+}

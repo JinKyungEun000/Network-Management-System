@@ -1,0 +1,37 @@
+{
+  "question": "패스워드 정책이 모든 장비에서 일관되게 적용되어 있는지 확인하려면 어떤 정보를 수집해야 하나요?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_044036",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_044036"
+    },
+    {
+      "step": "initial_draft",
+      "content": "패스워드 정책이 모든 장비에서 일관되게 적용되어 있는지 확인하려면 각 장비의 액세스 제어 목록(ACL) 및 사용자 계정 설정을 수집하여 비교해야 합니다.",
+      "timestamp": "20250901_044036"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "To verify if the password policy is consistently applied across all devices, you need to collect and compare the access control lists (ACLs) and user account settings of each device.\n\nSource of Reference: Network device configurations",
+      "timestamp": "20250901_044036"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "To verify if the password policy is consistently applied across all devices, you need to collect and compare the password complexity requirements, expiration settings, and account lockout policies configured on each device.\n\nSource of Reference: Network device configurations",
+      "timestamp": "20250901_044036"
+    },
+    {
+      "step": "iteration_3_revised",
+      "content": "To verify if the password policy is consistently applied across all devices, you need to collect and compare the password complexity requirements, expiration settings, and account lockout policies configured on each device. Ensure that the password encryption method and strength are also consistent across all devices.\n\nSource of Reference: Network device configurations",
+      "timestamp": "20250901_044036"
+    },
+    {
+      "step": "final_response",
+      "content": "Final Answer  \nCollect and compare password complexity requirements, expiration settings, account lockout policies, password encryption method, and strength across all devices to verify consistent password policy application.  \n\nExplanation  \nTo ensure uniform password policy enforcement, it is crucial to gather and analyze details such as password complexity rules, expiration configurations, account lockout parameters, encryption techniques, and password strength criteria from each network device. By comparing these settings, you can confirm if the password policy is consistently implemented across all devices.  \n\nReference  \nNetwork device configurations",
+      "timestamp": "20250901_044036"
+    }
+  ]
+}

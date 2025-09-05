@@ -1,0 +1,12 @@
+[METADATA]
+section: interface
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+ifname: GigabitEthernet0/0/0/1.400
+
+[CONTENT]
+[SECTION] interface
+name: GigabitEthernet0/0/0/1.400
+vlan_id: 400
+vrf: exam-l3vpn
+ipv4: 192.168.4.10 255.255.255.0

@@ -1,0 +1,11 @@
+[METADATA]
+section: interface
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+ifname: GigabitEthernet0/0/0/0.1
+
+[CONTENT]
+[SECTION] interface
+name: GigabitEthernet0/0/0/0.1
+mode: l2transport
+mtu: 1522

@@ -1,0 +1,10 @@
+[METADATA]
+section: snmp_usm
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+
+[CONTENT]
+[SECTION] snmp_usm
+- engine:80:00:61:81:05:01, user:initial, sec:initial, authProto:1.3.6.1.6.3.10.1.1.1, privProto:1.3.6.1.6.3.10.1.2.1, storage:nonVolatile
+- engine:80:00:61:81:05:01, user:initial_auth, sec:initial_auth, authProto:1.3.6.1.6.3.10.1.1.2, privProto:1.3.6.1.6.3.10.1.2.1, storage:nonVolatile, authKey:************
+- engine:80:00:61:81:05:01, user:initial_authPriv, sec:initial_authPriv, authProto:1.3.6.1.6.3.10.1.1.2, privProto:1.3.6.1.6.3.10.1.2.2, storage:nonVolatile, authKey:************, privKey:************

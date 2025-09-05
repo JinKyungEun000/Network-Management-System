@@ -1,0 +1,27 @@
+{
+  "question": "sample10 장비의 관리 IP 주소는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_093037",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_093037"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Sample10 장비의 관리 IP 주소는 192.168.1.10입니다.",
+      "timestamp": "20250902_093037"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "Sample10 장비의 관리 IP 주소는 172.16.1.133입니다.",
+      "timestamp": "20250902_093037"
+    },
+    {
+      "step": "final_response",
+      "content": "172.16.1.133",
+      "timestamp": "20250902_093037"
+    }
+  ]
+}

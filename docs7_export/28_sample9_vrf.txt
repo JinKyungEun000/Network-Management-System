@@ -1,0 +1,14 @@
+[METADATA]
+section: vrf
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+vrf: exam-l3vpn
+
+[CONTENT]
+[SECTION] vrf
+name: exam-l3vpn
+description: None
+import_rt:
+  - 65000:1000
+export_rt:
+  - 65000:1000

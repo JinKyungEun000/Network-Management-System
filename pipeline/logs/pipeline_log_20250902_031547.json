@@ -1,0 +1,22 @@
+{
+  "question": "sample7 장비에서 Ethernet0/1 인터페이스의 MOP xenabled 설정은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_031547",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_031547"
+    },
+    {
+      "step": "initial_draft",
+      "content": "MOP is not enabled on Ethernet0/1 interface of sample7 device.",
+      "timestamp": "20250902_031547"
+    },
+    {
+      "step": "final_response",
+      "content": "MOP is not enabled",
+      "timestamp": "20250902_031547"
+    }
+  ]
+}

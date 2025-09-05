@@ -1,0 +1,10 @@
+[METADATA]
+section: interface_Ethernet_0_2
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] interface_Ethernet_0_2
+interface.Ethernet.name: 0/2
+interface.Ethernet.ip.address.primary.address: 172.16.1.41
+interface.Ethernet.ip.address.primary.mask: 255.255.255.0

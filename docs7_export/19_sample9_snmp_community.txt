@@ -1,0 +1,8 @@
+[METADATA]
+section: snmp_community
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+
+[CONTENT]
+[SECTION] snmp_community
+- index:public, name:public, sec:public, storage:permanent

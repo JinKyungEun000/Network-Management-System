@@ -1,0 +1,14 @@
+[METADATA]
+section: device
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+
+[CONTENT]
+[SECTION] device
+name: sample9
+address: 172.16.1.132
+port: 22
+admin_state: unlocked
+authgroup: kreonet
+ned_id: cisco-iosxr-cli-7.69:cisco-iosxr-cli-7.69
+protocol: ssh

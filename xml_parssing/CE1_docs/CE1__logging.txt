@@ -1,0 +1,10 @@
+[METADATA]
+section: logging
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] logging
+logging.buffered.severity-level: debugging
+logging.console.severity-level: debugging
+logging.monitor.severity-level: debugging

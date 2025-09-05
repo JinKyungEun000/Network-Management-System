@@ -1,0 +1,22 @@
+{
+  "question": "CE2 장비의 로컬 사용자 수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_045209",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_045209"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE2 장비의 로컬 사용자 수는 16명입니다.",
+      "timestamp": "20250902_045209"
+    },
+    {
+      "step": "final_response",
+      "content": "16",
+      "timestamp": "20250902_045209"
+    }
+  ]
+}

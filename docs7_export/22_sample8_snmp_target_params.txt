@@ -1,0 +1,11 @@
+[METADATA]
+section: snmp_target_params
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+
+[CONTENT]
+[SECTION] snmp_target_params
+- name:inform_target_v3, mp:3, secModel:3, secName:remote, secLevel:noAuthNoPriv, storage:nonVolatile
+- name:target_v1, mp:0, secModel:1, secName:public, secLevel:noAuthNoPriv, storage:nonVolatile
+- name:target_v2, mp:1, secModel:2, secName:public, secLevel:noAuthNoPriv, storage:nonVolatile
+- name:trap_target_v3, mp:3, secModel:3, secName:public, secLevel:noAuthNoPriv, storage:nonVolatile

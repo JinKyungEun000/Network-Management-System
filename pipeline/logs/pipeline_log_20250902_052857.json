@@ -1,0 +1,22 @@
+{
+  "question": "CE1 장비의 BGP 상태를 요약해서 확인하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_052857",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_052857"
+    },
+    {
+      "step": "initial_draft",
+      "content": "`show ip bgp summary`",
+      "timestamp": "20250902_052857"
+    },
+    {
+      "step": "final_response",
+      "content": "show ip bgp summary",
+      "timestamp": "20250902_052857"
+    }
+  ]
+}

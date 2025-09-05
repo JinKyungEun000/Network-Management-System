@@ -1,0 +1,10 @@
+[METADATA]
+section: mpls_ldp
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+
+[CONTENT]
+[SECTION] mpls_ldp
+interfaces:
+  - GigabitEthernet0/0/0/0
+  - GigabitEthernet0/0/0/2

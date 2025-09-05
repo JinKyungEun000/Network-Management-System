@@ -1,0 +1,14 @@
+[METADATA]
+section: bgp_vrf
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+asn: 65000
+vrf: exam-l3vpn
+
+[CONTENT]
+[SECTION] bgp_vrf
+asn: 65000
+vrf: exam-l3vpn
+rd: 65000:1000
+redistribute_connected: True
+redistribute_static: True

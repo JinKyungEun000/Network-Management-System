@@ -1,0 +1,8 @@
+[METADATA]
+section: multilink
+device_name: CE2
+source: /workspace/jke/agent/dataset/ce2.xml
+
+[CONTENT]
+[SECTION] multilink
+bundle_name: authenticated

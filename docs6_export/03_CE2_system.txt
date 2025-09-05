@@ -1,0 +1,14 @@
+[METADATA]
+section: system
+device_name: CE2
+source: /workspace/jke/agent/dataset/ce2.xml
+
+[CONTENT]
+[SECTION] system
+hostname: CE2
+version: 15.4
+tailfned_police: cirmode
+timestamps:
+  - debug_msec: True
+  - log_msec: True
+timezone: KST 9:0

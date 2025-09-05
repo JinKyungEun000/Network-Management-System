@@ -1,0 +1,10 @@
+[METADATA]
+section: interface
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+ifname: 0/2
+
+[CONTENT]
+[SECTION] interface
+name: 0/2
+ip: 172.16.1.41 255.255.255.0

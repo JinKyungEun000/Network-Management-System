@@ -1,0 +1,27 @@
+{
+  "question": "sample10 장비의 BGP 이웃(피어) 수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_071355",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_071355"
+    },
+    {
+      "step": "initial_draft",
+      "content": "BGP 이웃 수는 0입니다.",
+      "timestamp": "20250902_071355"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "BGP 이웃 수는 8입니다.",
+      "timestamp": "20250902_071355"
+    },
+    {
+      "step": "final_response",
+      "content": "8",
+      "timestamp": "20250902_071355"
+    }
+  ]
+}

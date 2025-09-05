@@ -1,0 +1,14 @@
+[METADATA]
+section: device_meta
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] device_meta
+device.name: CE1
+device.address: 172.16.1.40
+device.port: 22
+device.authgroup: kreonet
+device.admin_state: unlocked
+device.cli.ned_id: cisco-ios-cli-6.109:cisco-ios-cli-6.109
+device.cli.protocol: ssh

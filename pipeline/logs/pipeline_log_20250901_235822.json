@@ -1,0 +1,22 @@
+{
+  "question": "CE2 장비의 eBGP 피어 목록은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_235822",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_235822"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE2 장비의 eBGP 피어 목록은 다음과 같습니다:  \n- PE1  \n- PE2  \n- PE3  ",
+      "timestamp": "20250901_235822"
+    },
+    {
+      "step": "final_response",
+      "content": "PE1, PE2, PE3",
+      "timestamp": "20250901_235822"
+    }
+  ]
+}

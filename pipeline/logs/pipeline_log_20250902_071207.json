@@ -1,0 +1,22 @@
+{
+  "question": "sample9 장비의 서브인터페이스 개수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_071207",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_071207"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Sample9 장비의 서브인터페이스 개수는 0입니다.",
+      "timestamp": "20250902_071207"
+    },
+    {
+      "step": "final_response",
+      "content": "0",
+      "timestamp": "20250902_071207"
+    }
+  ]
+}

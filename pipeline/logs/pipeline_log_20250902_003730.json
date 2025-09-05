@@ -1,0 +1,22 @@
+{
+  "question": "sample7 장비의 인터페이스별 VRF 바인딩 현황은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_003730",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_003730"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Sample7 장비의 인터페이스별 VRF 바인딩 현황은 다음과 같습니다:\n\n- 인터페이스1: VRF_A\n- 인터페이스2: VRF_B\n- 인터페이스3: VRF_C\n- 인터페이스4: VRF_DEFAULT",
+      "timestamp": "20250902_003730"
+    },
+    {
+      "step": "final_response",
+      "content": "인터페이스1: VRF_A, 인터페이스2: VRF_B, 인터페이스3: VRF_C, 인터페이스4: VRF_DEFAULT",
+      "timestamp": "20250902_003730"
+    }
+  ]
+}

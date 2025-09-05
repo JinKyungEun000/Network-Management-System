@@ -1,0 +1,10 @@
+[METADATA]
+section: interface_Ethernet_0_3
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] interface_Ethernet_0_3
+interface.Ethernet.name: 0/3
+interface.Ethernet.mop.xenabled: false
+interface.Ethernet.ip.no-address.address: false

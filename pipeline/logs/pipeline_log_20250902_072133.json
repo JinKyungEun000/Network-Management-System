@@ -1,0 +1,27 @@
+{
+  "question": "CE2 장비에서 VTY line의 login 방식은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_072133",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_072133"
+    },
+    {
+      "step": "initial_draft",
+      "content": "VTY line의 login 방식은 \"login\" 또는 \"login local\"입니다.",
+      "timestamp": "20250902_072133"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "VTY line의 login 방식은 \"login local\"입니다.",
+      "timestamp": "20250902_072133"
+    },
+    {
+      "step": "final_response",
+      "content": "login local",
+      "timestamp": "20250902_072133"
+    }
+  ]
+}

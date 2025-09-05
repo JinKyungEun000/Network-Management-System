@@ -1,0 +1,22 @@
+{
+  "question": "CE1 장비의 Route Target Export 설정 개수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_004110",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_004110"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE1 장비의 Route Target Export 설정 개수는 1개입니다.",
+      "timestamp": "20250902_004110"
+    },
+    {
+      "step": "final_response",
+      "content": "1",
+      "timestamp": "20250902_004110"
+    }
+  ]
+}

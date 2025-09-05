@@ -1,0 +1,22 @@
+{
+  "question": "sample10 장비의 호스트네임은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_004248",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_004248"
+    },
+    {
+      "step": "initial_draft",
+      "content": "sample10",
+      "timestamp": "20250902_004248"
+    },
+    {
+      "step": "final_response",
+      "content": "sample10",
+      "timestamp": "20250902_004248"
+    }
+  ]
+}

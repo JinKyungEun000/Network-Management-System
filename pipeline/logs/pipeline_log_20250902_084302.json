@@ -1,0 +1,22 @@
+{
+  "question": "BGP 피어 수가 5개 미만인 장비는 몇 개인가?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_084302",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_084302"
+    },
+    {
+      "step": "initial_draft",
+      "content": "BGP 피어 수가 5개 미만인 장비는 0개입니다.",
+      "timestamp": "20250902_084302"
+    },
+    {
+      "step": "final_response",
+      "content": "0",
+      "timestamp": "20250902_084302"
+    }
+  ]
+}

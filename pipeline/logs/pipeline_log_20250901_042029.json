@@ -1,0 +1,32 @@
+{
+  "question": "특정 BGP 피어가 다운된 상황에서 OSPF 기반 경로가 자동으로 대체되도록 설정했는지 확인하려면 어떤 명령어와 메트릭을 사용해야 할까요?",
+  "task_type": "Other Tasks",
+  "timestamp": "20250901_042029",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Other Tasks",
+      "timestamp": "20250901_042029"
+    },
+    {
+      "step": "initial_draft",
+      "content": "To ensure that OSPF routes automatically replace BGP routes when a specific BGP peer goes down, you can follow these steps:\n\n1. **Verify BGP Peer Status**:\n   - Check the status of the BGP peer to confirm it is down. Use the following command on the router where the BGP session is configured:\n     ```\n     show ip bgp summary\n     ```\n\n2. **Check OSPF Configuration**:\n   - Ensure OSPF is properly configured and running on the router. Verify the OSPF process and interfaces participating in OSPF using:\n     ```\n     show ip ospf interface\n     show ip ospf neighbor\n     ```\n\n3. **Adjust OSPF Metrics**:\n   - To make OSPF routes more preferable than BGP routes, you can adjust the OSPF metrics to be lower than the BGP metrics. Lower metrics are preferred in routing decisions.\n     - Access the OSPF configuration mode:\n       ```\n       conf t\n       router ospf <process-id>\n       ```\n     - Adjust the OSPF metric for specific routes or interfaces using the `metric` command:\n       ```\n       ip ospf cost <value>\n       ```\n\n4. **Verify Route Replacement**:\n   - After making the OSPF metric adjustments, monitor the routing table to confirm that OSPF routes are preferred over BGP routes when the specific BGP peer is down:\n     ```\n     show ip route\n     ```\n\n5. **Test Failover Scenario**:\n   - Simulate the BGP peer going down and observe if OSPF routes automatically replace BGP routes. You can do this by shutting down the BGP neighbor interface or disabling the BGP process temporarily.\n\nBy following these steps and adjusting OSPF metrics to be more favorable than BGP metrics, you can ensure that OSPF routes automatically take over when the specific BGP peer is down, providing network redundancy and continuity.",
+      "timestamp": "20250901_042029"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "To ensure that OSPF routes automatically replace BGP routes when a specific BGP peer goes down, you can follow these steps:\n\n1. **Verify BGP Peer Status**:\n   - Check the status of the BGP peer to confirm it is down. Use the following command on the router where the BGP session is configured:\n     ```\n     show ip bgp summary\n     ```\n\n2. **Check OSPF Configuration**:\n   - Ensure OSPF is properly configured and running on the router. Verify the OSPF process and interfaces participating in OSPF using:\n     ```\n     show ip ospf interface\n     show ip ospf neighbor\n     ```\n\n3. **Adjust OSPF Metrics**:\n   - To make OSPF routes more preferable than BGP routes, you can adjust the OSPF metrics to be lower than the BGP metrics. Lower metrics are preferred in routing decisions.\n     - Access the OSPF configuration mode:\n       ```\n       conf t\n       router ospf exam-l3vpn\n       ```\n     - Adjust the OSPF metric for specific routes or interfaces using the `metric` command:\n       ```\n       ip ospf cost <value>\n       ```\n\n4. **Verify Route Replacement**:\n   - After making the OSPF metric adjustments, monitor the routing table to confirm that OSPF routes are preferred over BGP routes when the specific BGP peer is down:\n     ```\n     show ip route\n     ```\n\n5. **Test Failover Scenario**:\n   - Simulate the BGP peer going down and observe if OSPF routes automatically replace BGP routes. You can do this by shutting down the BGP neighbor interface or disabling the BGP process temporarily.\n\nBy following these steps and adjusting OSPF metrics to be more favorable than BGP metrics, you can ensure that OSPF routes automatically take over when the specific BGP peer is down, providing network redundancy and continuity.\n\nReference: Retrieved network interface configurations.",
+      "timestamp": "20250901_042029"
+    },
+    {
+      "step": "iteration_3_revised",
+      "content": "To ensure that OSPF routes automatically replace BGP routes when a specific BGP peer goes down, you can follow these steps:\n\n1. **Verify BGP Peer Status**:\n   - Check the status of the BGP peer to confirm it is down. Use the following command on the router where the BGP session is configured:\n     ```\n     show ip bgp summary\n     ```\n\n2. **Check OSPF Configuration**:\n   - Ensure OSPF is properly configured and running on the router. Verify the OSPF process and interfaces participating in OSPF using:\n     ```\n     show ip ospf interface\n     show ip ospf neighbor\n     ```\n\n3. **Adjust OSPF Metrics**:\n   - To make OSPF routes more preferable than BGP routes, you can adjust the OSPF metrics to be lower than the BGP metrics. Lower metrics are preferred in routing decisions.\n     - Access the OSPF configuration mode:\n       ```\n       conf t\n       router ospf exam-l3vpn\n       ```\n     - Adjust the OSPF metric for specific routes or interfaces using the `metric` command:\n       ```\n       ip ospf cost <value>\n       ```\n\n4. **Verify Route Replacement**:\n   - After making the OSPF metric adjustments, monitor the routing table to confirm that OSPF routes are preferred over BGP routes when the specific BGP peer is down:\n     ```\n     show ip route\n     ```\n\n5. **Test Failover Scenario**:\n   - Simulate the BGP peer going down and observe if OSPF routes automatically replace BGP routes. You can do this by shutting down the BGP neighbor interface or disabling the BGP process temporarily.\n\nBy following these steps and adjusting OSPF metrics to be more favorable than BGP metrics, you can ensure that OSPF routes automatically take over when the specific BGP peer is down, providing network redundancy and continuity.\n\nReference: Retrieved BGP and OSPF configurations.",
+      "timestamp": "20250901_042029"
+    },
+    {
+      "step": "final_response",
+      "content": "Final Answer\nTo ensure OSPF routes automatically replace BGP routes when a specific BGP peer goes down, adjust OSPF metrics to be lower than BGP metrics.\n\nExplanation\nAdjust OSPF metrics to make OSPF routes more preferable than BGP routes when the specific BGP peer is down, ensuring automatic route replacement and network continuity.\n\nReference\nRetrieved BGP and OSPF configurations.",
+      "timestamp": "20250901_042029"
+    }
+  ]
+}

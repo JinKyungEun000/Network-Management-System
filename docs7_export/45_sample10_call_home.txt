@@ -1,0 +1,11 @@
+[METADATA]
+section: call_home
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+
+[CONTENT]
+[SECTION] call_home
+service_active: True
+smart_licensing: True
+profile: CiscoTAC-1
+transport_http: True

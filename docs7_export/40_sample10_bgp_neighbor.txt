@@ -1,0 +1,14 @@
+[METADATA]
+section: bgp_neighbor
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+asn: 65000
+neighbor: 2.2.2.2
+
+[CONTENT]
+[SECTION] bgp_neighbor
+asn: 65000
+neighbor: 2.2.2.2
+remote_as: 65000
+update_source: Loopback0
+afi_safi_vpnv4_unicast: True

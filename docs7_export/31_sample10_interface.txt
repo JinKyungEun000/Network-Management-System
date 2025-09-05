@@ -1,0 +1,10 @@
+[METADATA]
+section: interface
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+ifname: Loopback0
+
+[CONTENT]
+[SECTION] interface
+name: Loopback0
+ipv4: 4.4.4.4 255.255.255.255

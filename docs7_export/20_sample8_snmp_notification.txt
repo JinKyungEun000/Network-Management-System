@@ -1,0 +1,12 @@
+[METADATA]
+section: snmp_notification
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+
+[CONTENT]
+[SECTION] snmp_notification
+- name:std_v1_trap, tag:std_v1_trap, type:trap, storage:nonVolatile
+- name:std_v2_inform, tag:std_v2_inform, type:inform, storage:nonVolatile
+- name:std_v2_trap, tag:std_v2_trap, type:trap, storage:nonVolatile
+- name:std_v3_inform, tag:std_v3_inform, type:inform, storage:nonVolatile
+- name:std_v3_trap, tag:std_v3_trap, type:trap, storage:nonVolatile

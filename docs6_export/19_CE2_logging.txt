@@ -1,0 +1,10 @@
+[METADATA]
+section: logging
+device_name: CE2
+source: /workspace/jke/agent/dataset/ce2.xml
+
+[CONTENT]
+[SECTION] logging
+buffered: debugging
+console: debugging
+monitor: debugging

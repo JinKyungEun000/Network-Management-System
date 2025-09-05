@@ -1,0 +1,27 @@
+{
+  "question": "구성된 L2VPN pseudowire 회선(장비쌍) 목록은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_090523",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_090523"
+    },
+    {
+      "step": "initial_draft",
+      "content": "L2VPN pseudowire 회선 목록은 장비 쌍에 따라 다르므로, 특정 장비의 구성이나 상태를 확인해야 합니다. 일반적으로는 다음과 같은 명령어로 확인할 수 있습니다:\n\n1. Cisco: `show l2vpn pseudowire`\n2. Juniper: `show l2vpn connections`\n\n각 장비의 CLI에서 해당 명령어를 실행하여 목록을 확인하세요.",
+      "timestamp": "20250902_090523"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "L2VPN pseudowire 회선 목록은 다음과 같습니다:\n\n1. 장비 쌍: sample9 - sample7\n   - pw_id: 31\n   - pw_class: PWClass_13_30-30-30-30\n\n2. 장비 쌍: sample7 - sample9\n   - pw_id: 13\n   - pw_class: PWClass_13_30-30-30-30",
+      "timestamp": "20250902_090523"
+    },
+    {
+      "step": "final_response",
+      "content": "sample9 - sample7, sample7 - sample9",
+      "timestamp": "20250902_090523"
+    }
+  ]
+}

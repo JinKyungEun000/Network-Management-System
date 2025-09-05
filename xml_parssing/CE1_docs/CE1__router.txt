@@ -1,0 +1,15 @@
+[METADATA]
+section: router
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] router
+router.bgp.as-no: 65001
+router.bgp.bgp.log-neighbor-changes: true
+router.bgp.neighbor.id: 192.168.1.10
+router.bgp.neighbor.remote-as: 65000
+router.bgp.address-family.ipv4.af: unicast
+router.bgp.address-family.ipv4.network-address.network.number: 192.168.10.0
+router.bgp.address-family.ipv4.neighbor.id: 192.168.1.10
+router.bgp.address-family.vpnv4.af: unicast

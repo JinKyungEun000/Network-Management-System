@@ -1,0 +1,8 @@
+[METADATA]
+section: config_register
+device_name: CE2
+source: /workspace/jke/agent/dataset/ce2.xml
+
+[CONTENT]
+[SECTION] config_register
+value: 0x0

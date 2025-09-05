@@ -1,0 +1,8 @@
+[METADATA]
+section: tailfned
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] tailfned
+tailfned.police: cirmode

@@ -1,0 +1,7 @@
+[METADATA]
+section: redundancy
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] redundancy

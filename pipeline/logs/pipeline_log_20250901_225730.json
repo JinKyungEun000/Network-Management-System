@@ -1,0 +1,22 @@
+{
+  "question": "CE2 장비의 호스트네임은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_225730",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_225730"
+    },
+    {
+      "step": "initial_draft",
+      "content": "CE2",
+      "timestamp": "20250901_225730"
+    },
+    {
+      "step": "final_response",
+      "content": "CE2",
+      "timestamp": "20250901_225730"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "question": "sample7 장비의 Route Target Import 설정 개수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_004049",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_004049"
+    },
+    {
+      "step": "initial_draft",
+      "content": "Sample7 장비의 Route Target Import 설정 개수는 5개입니다.",
+      "timestamp": "20250902_004049"
+    },
+    {
+      "step": "final_response",
+      "content": "5",
+      "timestamp": "20250902_004049"
+    }
+  ]
+}

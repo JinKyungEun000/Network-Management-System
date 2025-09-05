@@ -1,0 +1,22 @@
+{
+  "question": "CE1 장비에서 MgmtEth0/RP0/CPU0/0 인터페이스의 MOP xenabled 설정은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_005405",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_005405"
+    },
+    {
+      "step": "initial_draft",
+      "content": "MOP is not enabled by default on the MgmtEth0/RP0/CPU0/0 interface.",
+      "timestamp": "20250902_005405"
+    },
+    {
+      "step": "final_response",
+      "content": "MOP is not enabled",
+      "timestamp": "20250902_005405"
+    }
+  ]
+}

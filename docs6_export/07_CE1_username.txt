@@ -1,0 +1,11 @@
+[METADATA]
+section: username
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+username: nso
+
+[CONTENT]
+[SECTION] username
+name: nso
+privilege: 15
+secret: type=5, secret=************

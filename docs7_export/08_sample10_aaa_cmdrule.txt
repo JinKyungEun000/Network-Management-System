@@ -1,0 +1,13 @@
+[METADATA]
+section: aaa_cmdrule
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+
+[CONTENT]
+[SECTION] aaa_cmdrule
+cmdrule: 2
+context: *
+command: show running-config aaa
+group: aaa-r
+ops: rx
+action: accept

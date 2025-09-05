@@ -1,0 +1,11 @@
+[METADATA]
+section: username
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] username
+username.name: nso
+username.privilege: 15
+username.secret.type: 5
+username.secret.secret: $1$ou/O$Fc2FfZtj0B5/97GkzArNj/

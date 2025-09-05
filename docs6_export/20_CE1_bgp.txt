@@ -1,0 +1,15 @@
+[METADATA]
+section: bgp
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+
+[CONTENT]
+[SECTION] bgp
+as: 65001
+neighbors:
+  - id: 192.168.1.10, remote_as: 65000
+networks:
+  - 192.168.10.0
+activated_neighbors:
+  - 192.168.1.10
+vpnv4_unicast: present

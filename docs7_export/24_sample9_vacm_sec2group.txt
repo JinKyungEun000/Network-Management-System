@@ -1,0 +1,12 @@
+[METADATA]
+section: vacm_sec2group
+device_name: sample9
+source: /workspace/jke/agent/dataset/sample9.xml
+
+[CONTENT]
+[SECTION] vacm_sec2group
+- model:1, secName:public, group:all-rights, storage:nonVolatile
+- model:2, secName:public, group:all-rights, storage:nonVolatile
+- model:3, secName:initial, group:initial, storage:nonVolatile
+- model:3, secName:initial_auth, group:initial, storage:nonVolatile
+- model:3, secName:initial_authPriv, group:initial, storage:nonVolatile

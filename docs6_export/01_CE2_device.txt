@@ -1,0 +1,14 @@
+[METADATA]
+section: device
+device_name: CE2
+source: /workspace/jke/agent/dataset/ce2.xml
+
+[CONTENT]
+[SECTION] device
+name: CE2
+address: 172.16.1.41
+port: 22
+admin_state: unlocked
+authgroup: kreonet
+ned_id: cisco-ios-cli-6.109:cisco-ios-cli-6.109
+protocol: ssh

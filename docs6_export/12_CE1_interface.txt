@@ -1,0 +1,11 @@
+[METADATA]
+section: interface
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+ifname: 0/3
+
+[CONTENT]
+[SECTION] interface
+name: 0/3
+no_address: false
+mop_enabled: false

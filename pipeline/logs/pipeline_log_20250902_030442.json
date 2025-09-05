@@ -1,0 +1,32 @@
+{
+  "question": "CE2 장비에서 VTY의 first~last 라인 번호는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_030442",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_030442"
+    },
+    {
+      "step": "initial_draft",
+      "content": "0~4입니다.",
+      "timestamp": "20250902_030442"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "0-4입니다.",
+      "timestamp": "20250902_030442"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "0-4",
+      "timestamp": "20250902_030442"
+    },
+    {
+      "step": "final_response",
+      "content": "0-4",
+      "timestamp": "20250902_030442"
+    }
+  ]
+}

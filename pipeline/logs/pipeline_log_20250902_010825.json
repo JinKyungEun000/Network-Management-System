@@ -1,0 +1,27 @@
+{
+  "question": "CE1 장비에서 BGP 피어 상태를 요약해서 확인하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_010825",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_010825"
+    },
+    {
+      "step": "initial_draft",
+      "content": "`show ip bgp summary`",
+      "timestamp": "20250902_010825"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "`show ip bgp summary vrf exam-l3vpn`",
+      "timestamp": "20250902_010825"
+    },
+    {
+      "step": "final_response",
+      "content": "show ip bgp summary vrf exam-l3vpn",
+      "timestamp": "20250902_010825"
+    }
+  ]
+}

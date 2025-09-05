@@ -1,0 +1,11 @@
+[METADATA]
+section: aaa_group
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+group: root-system
+
+[CONTENT]
+[SECTION] aaa_group
+name: root-system
+gid: 100
+users: %%__system_user__%%, nso

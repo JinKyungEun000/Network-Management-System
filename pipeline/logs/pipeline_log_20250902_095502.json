@@ -1,0 +1,22 @@
+{
+  "question": "CE1 장비에서 OSPF 이웃 상태를 조회하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_095502",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_095502"
+    },
+    {
+      "step": "initial_draft",
+      "content": "`show ip ospf neighbor`",
+      "timestamp": "20250902_095502"
+    },
+    {
+      "step": "final_response",
+      "content": "show ip ospf neighbor",
+      "timestamp": "20250902_095502"
+    }
+  ]
+}

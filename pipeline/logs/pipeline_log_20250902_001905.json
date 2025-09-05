@@ -1,0 +1,22 @@
+{
+  "question": "sample10 의 OSPF Area 0 인터페이스 목록은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_001905",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_001905"
+    },
+    {
+      "step": "initial_draft",
+      "content": "The OSPF Area 0 interface list for sample10 is not provided. Please specify the device configuration for accurate details.",
+      "timestamp": "20250902_001905"
+    },
+    {
+      "step": "final_response",
+      "content": "sample10",
+      "timestamp": "20250902_001905"
+    }
+  ]
+}

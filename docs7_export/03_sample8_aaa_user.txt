@@ -1,0 +1,14 @@
+[METADATA]
+section: aaa_user
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+username: nso
+
+[CONTENT]
+[SECTION] aaa_user
+name: nso
+uid: 9000
+gid: 100
+password: ************
+ssh_keydir: /var/confd/homes/nso/.ssh
+homedir: /var/confd/homes/nso

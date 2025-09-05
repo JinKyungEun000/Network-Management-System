@@ -1,0 +1,8 @@
+[METADATA]
+section: service_cli
+device_name: sample8
+source: /workspace/jke/agent/dataset/sample8.xml
+
+[CONTENT]
+[SECTION] service_cli
+interactive: enabled

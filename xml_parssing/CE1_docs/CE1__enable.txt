@@ -1,0 +1,10 @@
+[METADATA]
+section: enable
+device_name: CE1
+source: /workspace/jke/xml_parssing/ce1.xml
+
+[CONTENT]
+[SECTION] enable
+enable.password.secret: 12345678
+enable.secret.type: 5
+enable.secret.secret: $1$8dga$xaXiEHsAP7p2QDiR0VAQr0

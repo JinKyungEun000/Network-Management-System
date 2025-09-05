@@ -1,0 +1,12 @@
+[METADATA]
+section: sdr
+device_name: sample10
+source: /workspace/jke/agent/dataset/sample10.xml
+
+[CONTENT]
+[SECTION] sdr
+name: default-sdr
+resources:
+- LC: cpu=1, mem=1
+- RP: cpu=1, mem=2
+location: all

@@ -1,0 +1,37 @@
+{
+  "question": "sample10 장비의 인터페이스별 VRF 바인딩 현황은?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_034133",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_034133"
+    },
+    {
+      "step": "initial_draft",
+      "content": "To retrieve the VRF binding status per interface on the sample10 device, you can use the following command:\n\n```\nshow ip vrf interfaces\n```",
+      "timestamp": "20250901_034133"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "```\nshow ip vrf interfaces GigabitEthernet0/0/0/1.100\n```",
+      "timestamp": "20250901_034133"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "```\nshow ip vrf interfaces GigabitEthernet0/0/0/1.100 vrf exam-l3vpn\n```\n\nSource of Reference: Retrieved network configuration data.",
+      "timestamp": "20250901_034133"
+    },
+    {
+      "step": "iteration_3_revised",
+      "content": "```\nshow ip vrf interfaces\n``` \n\nSource of Reference: Retrieved network configuration data.",
+      "timestamp": "20250901_034133"
+    },
+    {
+      "step": "final_response",
+      "content": "Final Answer\n```\nshow ip vrf interfaces\n```\n\nExplanation\nThis command will display the VRF binding status per interface on the sample10 device.\n\nReference",
+      "timestamp": "20250901_034133"
+    }
+  ]
+}

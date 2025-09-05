@@ -1,0 +1,27 @@
+{
+  "question": "sample10 의 OSPF 프로세스 ID는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_001938",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_001938"
+    },
+    {
+      "step": "initial_draft",
+      "content": "sample10의 OSPF 프로세스 ID는 10입니다.",
+      "timestamp": "20250902_001938"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "sample10의 OSPF 프로세스 ID는 1입니다.",
+      "timestamp": "20250902_001938"
+    },
+    {
+      "step": "final_response",
+      "content": "1",
+      "timestamp": "20250902_001938"
+    }
+  ]
+}

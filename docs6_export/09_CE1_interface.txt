@@ -1,0 +1,11 @@
+[METADATA]
+section: interface
+device_name: CE1
+source: /workspace/jke/agent/dataset/ce1.xml
+ifname: 0/0.100
+
+[CONTENT]
+[SECTION] interface
+name: 0/0.100
+vlan_id: 100
+ip: 192.168.1.11 255.255.255.0

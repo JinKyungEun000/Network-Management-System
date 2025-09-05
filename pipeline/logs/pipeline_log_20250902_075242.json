@@ -1,0 +1,22 @@
+{
+  "question": "특정 BGP 피어가 다운된 상황에서 OSPF 기반 경로가 자동으로 대체되도록 설정했는지 확인하려면 어떤 명령어와 메트릭을 사용해야 할까요?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_075242",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_075242"
+    },
+    {
+      "step": "initial_draft",
+      "content": "명령어: `show ip route`  \n메트릭: OSPF 경로의 메트릭은 기본적으로 Cost입니다.",
+      "timestamp": "20250902_075242"
+    },
+    {
+      "step": "final_response",
+      "content": "show ip route, Cost",
+      "timestamp": "20250902_075242"
+    }
+  ]
+}

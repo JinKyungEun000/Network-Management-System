@@ -1,0 +1,32 @@
+{
+  "question": "CE1 장비의 BGP 네이버 192.168.1.10에 나가는(out) 방향으로 'RM_OUT' 라우트맵을 적용하는 명령어는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250901_041332",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250901_041332"
+    },
+    {
+      "step": "initial_draft",
+      "content": "router bgp [자신의_ASN]\nneighbor 192.168.1.10 route-map RM_OUT out",
+      "timestamp": "20250901_041332"
+    },
+    {
+      "step": "iteration_1_revised",
+      "content": "router bgp 65000\nneighbor 1.1.1.1 update-source Loopback0\nneighbor 1.1.1.1 route-map RM_OUT out\nneighbor 1.1.1.1 send-community\nneighbor 1.1.1.1 activate\nneighbor 1.1.1.1 next-hop-self\n\nSource: Retrieved reference content",
+      "timestamp": "20250901_041332"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "router bgp 65000\nneighbor 192.168.1.10 route-map RM_OUT out\nneighbor 192.168.1.10 send-community\nneighbor 192.168.1.10 activate\nneighbor 192.168.1.10 next-hop-self\n\nSource: Retrieved reference content",
+      "timestamp": "20250901_041332"
+    },
+    {
+      "step": "final_response",
+      "content": "Final Answer\nrouter bgp 65000\\nneighbor 192.168.1.10 route-map RM_OUT out\\nneighbor 192.168.1.10 send-community\\nneighbor 192.168.1.10 activate\\nneighbor 192.168.1.10 next-hop-self\n\nExplanation\nThe final answer provides the exact command sequence to apply the 'RM_OUT' route-map in the outbound direction towards the BGP neighbor 192.168.1.10 on CE1 device.\n\nReference\nRetrieved reference content",
+      "timestamp": "20250901_041332"
+    }
+  ]
+}

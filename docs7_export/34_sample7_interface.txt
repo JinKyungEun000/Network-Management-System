@@ -1,0 +1,11 @@
+[METADATA]
+section: interface
+device_name: sample7
+source: /workspace/jke/agent/dataset/sample7.xml
+ifname: GigabitEthernet0/0/0/2
+
+[CONTENT]
+[SECTION] interface
+name: GigabitEthernet0/0/0/2
+ipv4: 10.1.15.1 255.255.255.0
+shutdown: False

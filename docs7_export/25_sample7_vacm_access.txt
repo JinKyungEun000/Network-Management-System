@@ -1,0 +1,11 @@
+[METADATA]
+section: vacm_access
+device_name: sample7
+source: /workspace/jke/agent/dataset/sample7.xml
+
+[CONTENT]
+[SECTION] vacm_access
+- group:initial, secModel:3, secLevel:noAuthNoPriv, read:internet, write:internet, notify:internet
+- group:initial, secModel:3, secLevel:authNoPriv, read:internet, write:internet, notify:internet
+- group:initial, secModel:3, secLevel:authPriv, read:internet, write:internet, notify:internet
+- group:all-rights, secModel:0, secLevel:noAuthNoPriv, read:internet, write:internet, notify:internet

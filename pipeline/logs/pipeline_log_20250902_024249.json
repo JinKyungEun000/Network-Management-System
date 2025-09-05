@@ -1,0 +1,27 @@
+{
+  "question": "sample10 장비의 로컬 사용자 수는?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_024249",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_024249"
+    },
+    {
+      "step": "initial_draft",
+      "content": "로컬 사용자 수는 10명입니다.",
+      "timestamp": "20250902_024249"
+    },
+    {
+      "step": "iteration_2_revised",
+      "content": "로컬 사용자 수는 3명입니다.",
+      "timestamp": "20250902_024249"
+    },
+    {
+      "step": "final_response",
+      "content": "3",
+      "timestamp": "20250902_024249"
+    }
+  ]
+}

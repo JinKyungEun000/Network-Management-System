@@ -1,0 +1,22 @@
+{
+  "question": "sample9 장비에서 IP CEF가 활성화되어 있습니까?",
+  "task_type": "Simple Lookup Tasks",
+  "timestamp": "20250902_004624",
+  "pipeline_steps": [
+    {
+      "step": "task_classification",
+      "content": "Simple Lookup Tasks",
+      "timestamp": "20250902_004624"
+    },
+    {
+      "step": "initial_draft",
+      "content": "IP CEF가 활성화되어 있습니다.",
+      "timestamp": "20250902_004624"
+    },
+    {
+      "step": "final_response",
+      "content": "sample9",
+      "timestamp": "20250902_004624"
+    }
+  ]
+}
